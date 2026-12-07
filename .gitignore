@@ -1,0 +1,21 @@
+# Sorties de diagnostic qui peuvent contenir des données de locataire
+*.log
+*.csv
+
+# Dossiers de build et de test
+bin/
+obj/
+out/
+TestResults/
+
+# Rapports PSScriptAnalyzer
+ScriptAnalyzerResults.*
+
+# Fichiers propres au système
+Thumbs.db
+.DS_Store
+
+# Éditeurs
+.vs/
+.vscode/
+*.user
